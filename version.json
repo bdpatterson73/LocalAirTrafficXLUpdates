@@ -1,6 +1,6 @@
 {
-  "version": "1.0.23",
-  "build": 23,
-  "firmwareUrl": "https://github.com/bdpatterson73/LocalAirTrafficXLUpdates/releases/download/v1.0.23/firmware.bin",
+  "version": "1.0.24",
+  "build": 24,
+  "firmwareUrl": "https://github.com/bdpatterson73/LocalAirTrafficXLUpdates/releases/download/v1.0.24/firmware.bin",
   "releaseNotes": "v2."
 }
